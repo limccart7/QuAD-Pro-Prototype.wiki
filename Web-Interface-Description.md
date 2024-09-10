@@ -54,21 +54,15 @@ Style is all written in CSS. In the future you might want to include a separate 
 **Head: Scripts (lines 251 - 336)**
 
 ![QUAD Pro Web Interface Documentation (4)](https://github.com/user-attachments/assets/fdcb4a6e-1dec-46f8-9d58-f97889cf7290)
-
 ![QUAD Pro Web Interface Documentation (5)](https://github.com/user-attachments/assets/3126e959-c441-45e4-85d2-2a02469e3a51)
-
 ![QUAD Pro Web Interface Documentation (6)](https://github.com/user-attachments/assets/caf1617a-7673-480b-9f47-2c2feaae1f17)
-
 ![QUAD Pro Web Interface Documentation (7)](https://github.com/user-attachments/assets/029dc15f-b030-4d4f-ab77-4e9c7c673c87)
 
 **Body: Form (lines 348 - 392)**
 
 ![QUAD Pro Web Interface Documentation (8)](https://github.com/user-attachments/assets/24fe8e9a-8425-480a-b752-c8eecfc6a25a)
-
 ![QUAD Pro Web Interface Documentation (9)](https://github.com/user-attachments/assets/8745ef00-eed6-4cc9-ada0-ee63e30f5e20)
-
 ![QUAD Pro Web Interface Documentation (10)](https://github.com/user-attachments/assets/91828f3c-41b0-4490-83db-bc47676e8680)
-
 ![QUAD Pro Web Interface Documentation (11)](https://github.com/user-attachments/assets/8eac1f83-4cd8-49aa-bb15-313126159c3c)
 
 **Body: Message History Box (lines 398 - 404)**
@@ -84,19 +78,12 @@ The rest of the helper functions are pretty self explanatory, and generally do a
 ## Code Walkthrough: UI_app.py
 
 ![QUAD Pro Web Interface Documentation (14)](https://github.com/user-attachments/assets/b7b4a778-104d-44f2-9e1e-be0215008ae8)
-
 ![QUAD Pro Web Interface Documentation (15)](https://github.com/user-attachments/assets/5c0bff03-8307-41ea-91ea-7f00f6364f8e)
-
 ![QUAD Pro Web Interface Documentation (16)](https://github.com/user-attachments/assets/f381ef46-1a46-4a34-8e76-a6f18a941cce)
-
 ![QUAD Pro Web Interface Documentation (17)](https://github.com/user-attachments/assets/16da3a9a-bdfc-44e6-a630-b6b3ffc03460)
-
 ![QUAD Pro Web Interface Documentation (18)](https://github.com/user-attachments/assets/1884b75f-8134-44f6-a989-63677dd202e5)
-
 ![QUAD Pro Web Interface Documentation (19)](https://github.com/user-attachments/assets/051b1909-97be-4cf2-ab3b-7ad399a3d372)
-
 ![QUAD Pro Web Interface Documentation (20)](https://github.com/user-attachments/assets/13d2d426-67d7-4aa3-ad7b-62337f17569e)
-
 ![QUAD Pro Web Interface Documentation (21)](https://github.com/user-attachments/assets/2c7bc5ec-a76b-43c1-8eca-520e73175c21)
 
 ## Message Formats:
@@ -112,6 +99,7 @@ There are many message formats used in QUAD Pro. Here is a guide to the ones rel
 ![image](https://github.com/user-attachments/assets/d1501079-e262-40eb-b7b2-cf3b1c58cd8d)
 
 **Server to client:** Received messages
+
 ![image](https://github.com/user-attachments/assets/d21d8be2-b704-49cd-b1df-0c81f577a555)
 
 ## Helpful resources
